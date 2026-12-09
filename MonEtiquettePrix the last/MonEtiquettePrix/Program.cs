@@ -1,4 +1,4 @@
-﻿using SAPbobsCOM;
+using SAPbobsCOM;
 using SAPbouiCOM;
 using System;
 using System.Data;
@@ -776,7 +776,7 @@ namespace MonEtiquettePrix
                         while (!orec.EoF)
                         {
                             string barcode = orec.Fields.Item(2).Value.ToString();
-                            string article = orec.Fields.Item(0).Value.ToString();
+                            string article = orec.Fields.Item(1).Value.ToString();
                             string price = orec.Fields.Item(3).Value.ToString("### ### ###.##") + " CFA";
                             string PCBC = orec.Fields.Item(4).Value.ToString();
                             string newprice = orec.Fields.Item(5).Value.ToString("### ### ###.##") + " CFA";
