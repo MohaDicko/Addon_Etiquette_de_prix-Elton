@@ -4,9 +4,9 @@ Add-on SAP Business One (`MonEtiquettePrix`) en C# (.NET Framework 4.8) pour la 
 
 ## Structure
 
-- `MonEtiquettePrix the last/MonEtiquettePrix.sln` — Solution Visual Studio
-- `MonEtiquettePrix the last/MonEtiquettePrix/Program.cs` — Code principal de l'add-on
-- `MonEtiquettePrix the last/MonEtiquettePrix/SRF/` — Formulaires SAP Business One (`main.srf`, `selection.srf`, `gba.srf`)
+- `MonEtiquettePrix.sln` — Solution Visual Studio
+- `MonEtiquettePrix/Program.cs` — Code principal de l'add-on
+- `MonEtiquettePrix/SRF/` — Formulaires SAP Business One (`main.srf`, `selection.srf`, `gba.srf`)
 
 ## Prérequis
 
