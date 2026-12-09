@@ -71,7 +71,10 @@ namespace MonEtiquettePrix
             string sConnectionString;
 
             SboGuiApi = new SboGuiApi();
-            sConnectionString = Convert.ToString(Environment.GetCommandLineArgs().GetValue(1));
+            string[] args = Environment.GetCommandLineArgs();
+            sConnectionString = args.Length > 1
+                ? Convert.ToString(args.GetValue(1))
+                : "0030002C0030002C00530041005000420044005F00440061007400650076002C0050004C006F006D0056004900490056";
             SboGuiApi.Connect(sConnectionString);
             SBO_Application = SboGuiApi.GetApplication();
 
